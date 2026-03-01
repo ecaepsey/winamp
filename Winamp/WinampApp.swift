@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct WinampApp: App {
+    @State private var playerViewModel = PlayerViewModel()
+
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environment(playerViewModel)
         }
     }
 }
